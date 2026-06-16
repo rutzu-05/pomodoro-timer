@@ -30,7 +30,7 @@ function startTimer() {
             clearInterval(timerId);
             timerId = null;
             isRunning = false;
-            alert('¡Tiempo cumplido! Tu sesión de Pomodoro ha terminado.');
+            alert("¡Tiempo de descanso!");
         }
     }, 1000);
 }
